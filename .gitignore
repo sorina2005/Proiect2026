@@ -1,0 +1,11 @@
+﻿# Visual Studio fișiere temporare și cache
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.vsdx
+
+# Fișiere de build și log-uri
+*.log
+*.tmp
