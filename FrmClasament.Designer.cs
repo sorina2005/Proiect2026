@@ -28,79 +28,86 @@
         /// </summary>
         private void InitializeComponent()
         {
-            label1 = new Label();
-            dataGridView1 = new DataGridView();
-            Column1 = new DataGridViewTextBoxColumn();
-            Column2 = new DataGridViewTextBoxColumn();
-            Column3 = new DataGridViewTextBoxColumn();
-            button1 = new Button();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
+            lblTitluTop = new Label();
+            gridTopScoruri = new DataGridView();
+            Loc = new DataGridViewTextBoxColumn();
+            NumeJucator = new DataGridViewTextBoxColumn();
+            Punctaj = new DataGridViewTextBoxColumn();
+            btnInpoi = new Button();
+            ((System.ComponentModel.ISupportInitialize)gridTopScoruri).BeginInit();
             SuspendLayout();
             // 
-            // label1
+            // lblTitluTop
             // 
-            label1.AutoSize = true;
-            label1.Location = new Point(39, 29);
-            label1.Name = "label1";
-            label1.Size = new Size(38, 15);
-            label1.TabIndex = 0;
-            label1.Text = "label1";
+            lblTitluTop.AutoSize = true;
+            lblTitluTop.Font = new Font("Segoe UI", 20F);
+            lblTitluTop.Location = new Point(39, 29);
+            lblTitluTop.Name = "lblTitluTop";
+            lblTitluTop.Size = new Size(189, 37);
+            lblTitluTop.TabIndex = 0;
+            lblTitluTop.Text = "TOP JUCATORI";
             // 
-            // dataGridView1
+            // gridTopScoruri
             // 
-            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Columns.AddRange(new DataGridViewColumn[] { Column1, Column2, Column3 });
-            dataGridView1.Location = new Point(45, 101);
-            dataGridView1.Name = "dataGridView1";
-            dataGridView1.Size = new Size(342, 150);
-            dataGridView1.TabIndex = 1;
+            gridTopScoruri.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            gridTopScoruri.Columns.AddRange(new DataGridViewColumn[] { Loc, NumeJucator, Punctaj });
+            gridTopScoruri.Location = new Point(45, 101);
+            gridTopScoruri.Name = "gridTopScoruri";
+            gridTopScoruri.ReadOnly = true;
+            gridTopScoruri.Size = new Size(342, 154);
+            gridTopScoruri.TabIndex = 1;
             // 
-            // Column1
+            // Loc
             // 
-            Column1.HeaderText = "Column1";
-            Column1.Name = "Column1";
+            Loc.HeaderText = "LOC";
+            Loc.Name = "Loc";
+            Loc.ReadOnly = true;
             // 
-            // Column2
+            // NumeJucator
             // 
-            Column2.HeaderText = "Column2";
-            Column2.Name = "Column2";
+            NumeJucator.HeaderText = "NUME JUCATOR";
+            NumeJucator.Name = "NumeJucator";
+            NumeJucator.ReadOnly = true;
             // 
-            // Column3
+            // Punctaj
             // 
-            Column3.HeaderText = "Column3";
-            Column3.Name = "Column3";
+            Punctaj.HeaderText = "PUNCTAJ";
+            Punctaj.Name = "Punctaj";
+            Punctaj.ReadOnly = true;
             // 
-            // button1
+            // btnInpoi
             // 
-            button1.Location = new Point(45, 352);
-            button1.Name = "button1";
-            button1.Size = new Size(75, 23);
-            button1.TabIndex = 2;
-            button1.Text = "button1";
-            button1.UseVisualStyleBackColor = true;
+            btnInpoi.Location = new Point(45, 377);
+            btnInpoi.Name = "btnInpoi";
+            btnInpoi.Size = new Size(114, 38);
+            btnInpoi.TabIndex = 2;
+            btnInpoi.Text = "Inapoi";
+            btnInpoi.UseVisualStyleBackColor = true;
+            btnInpoi.Click += btnInapoi_Click;
             // 
             // FrmClasament
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
-            Controls.Add(button1);
-            Controls.Add(dataGridView1);
-            Controls.Add(label1);
+            ClientSize = new Size(451, 462);
+            Controls.Add(btnInpoi);
+            Controls.Add(gridTopScoruri);
+            Controls.Add(lblTitluTop);
             Name = "FrmClasament";
             Text = "FrmClasament";
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
+            Load += FrmClasament_Load;
+            ((System.ComponentModel.ISupportInitialize)gridTopScoruri).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
 
         #endregion
 
-        private Label label1;
-        private DataGridView dataGridView1;
-        private DataGridViewTextBoxColumn Column1;
-        private DataGridViewTextBoxColumn Column2;
-        private DataGridViewTextBoxColumn Column3;
-        private Button button1;
+        private Label lblTitluTop;
+        private DataGridView gridTopScoruri;
+        private Button btnInpoi;
+        private DataGridViewTextBoxColumn Loc;
+        private DataGridViewTextBoxColumn NumeJucator;
+        private DataGridViewTextBoxColumn Punctaj;
     }
 }
