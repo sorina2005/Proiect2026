@@ -1,33 +1,36 @@
-# Proiect2026 - Aplicatie pentru Testarea Cunostintelor Generale
+# Proiect2026 - General Knowledge Quiz Application
 
-## Descriere Proiect
-**Proiect2026** este o aplicatie desktop dezvoltata in limbajul **C#** utilizand framework-ul **Windows Forms**. Scopul principal al software-ului este evaluarea cunostintelor generale ale utilizatorilor printr-un sistem de chestionare interactiv. Aplicatia permite gestionarea intrebarilor, monitorizarea progresului in timp real si salvarea scorurilor intr-un clasament global.
+## Project Description
+**Proiect2026** is a desktop application developed in **C#** utilizing the **Windows Forms** framework. The primary objective of this software is to evaluate users' general knowledge through an interactive questionnaire system. The application facilitates efficient question management, real-time progress monitoring, and the archival of scores within a global ranking system.
 
-## Functionalitati Principale
-* **Sistem de Autentificare:** Modul dedicat pentru identificarea utilizatorilor si gestionarea sesiunilor de joc.
-* **Motor de Evaluare:** Generarea dinamica a intrebarilor dintr-o baza de date externa, cu functii de amestecare (shuffling) pentru a asigura diversitatea.
-* **Modul de Administrare:** Interfata securizata pentru incarcarea datelor din fisiere text si exportul acestora in format binar.
-* **Sistem de Clasament:** Vizualizarea celor mai bune 10 performante, sortate algoritmic prin tehnologii LINQ.
-* **Persistenta Datelor:** Stocarea informatiilor despre scoruri in fisiere plane (`.txt`) si a bazei de intrebari prin serializare binara.
+## Key Features
+* **Authentication System:** A dedicated module for user identification and session management.
+* **Evaluation Engine:** Dynamic question generation from an external database, featuring shuffling algorithms to ensure variety and prevent pattern recognition.
+* **Administration Module:** A secure interface designed for loading data from text files and exporting database states into binary format.
+* **Ranking System:** Real-time visualization of the top 10 performances, algorithmically sorted using LINQ technologies.
+* **Data Persistence:** Robust storage of scoring information in flat files (`.txt`) and question database management via binary serialization.
 
-## Arhitectura Tehnica si Concepte Programare
-Proiectul a fost structurat pentru a respecta bunele practici de inginerie software, utilizand urmatoarele concepte:
 
-### 1. Programare Orientata pe Obiecte (POO)
-* **Abstractizare si Mostenire:** Utilizarea clasei abstracte `intrebare` ca fundament pentru diverse tipuri de itemi de evaluare.
-* **Polimorfism:** Implementarea metodei `verificarespuns` prin suprascriere (override), permitand un comportament specific pentru clasa `intrebaregrila`.
-* **Interfete:** Utilizarea interfetei `ievaluabil` pentru a contracta comportamentul de validare a raspunsurilor.
 
-### 2. Gestiunea Datelor
-* **Colectii Generice:** Utilizarea `List<T>` pentru manipularea dinamica a obiectelor in memorie.
-* **LINQ (Language Integrated Query):** Aplicarea expresiilor Lambda pentru sortarea si filtrarea datelor in modulul de clasament.
-* **Serializare:** Implementarea clasei `BinaryFormatter` pentru salvarea starii obiectelor intr-un format eficient.
+## Technical Architecture and Programming Concepts
+The project is structured to adhere to software engineering best practices, utilizing the following core concepts:
 
-### 3. Controlul Fluxului si Exceptii
-* **Custom Exceptions:** Definirea clasei `quizexception` pentru tratarea situatiilor de eroare specifice logicii de business a aplicatiei.
-* **Validari de Input:** Verificarea integritatii datelor introduse de utilizator in formularele de login si administrare.
+### 1. Object-Oriented Programming (OOP)
+* **Abstraction and Inheritance:** Utilization of the `intrebare` abstract class as a fundamental template for various evaluation item types.
+* **Polymorphism:** Implementation of the `verificarespuns` method via overriding, enabling specific validation logic for the `intrebaregrila` class.
+* **Interfaces:** Use of the `ievaluabil` interface to establish a formal contract for answer validation behaviors.
 
-## Instructiuni de Rulare
-1. Asigurati-va ca aveti instalat **.NET Framework** sau Visual Studio.
-2. Clonati depozitul (repository).
-3. Deschideti fisierul `Proiect2026.sln` si executati comanda **Build & Run**.
+### 2. Data Management
+* **Generic Collections:** Employment of `List<T>` for efficient and dynamic object manipulation in memory.
+* **LINQ (Language Integrated Query):** Application of Lambda expressions to perform advanced sorting and filtering of dataset records within the ranking module.
+* **Serialization:** Implementation of the `BinaryFormatter` class to maintain object state across sessions in an efficient binary format.
+
+### 3. Control Flow and Exception Handling
+* **Custom Exceptions:** Definition of the `quizexception` class to manage and resolve error scenarios specific to the application's business logic.
+* **Input Validation:** Rigorous verification of data integrity for all user-provided information within login and administration forms.
+
+## Setup and Execution
+1. Ensure that the **.NET Framework** or **Visual Studio** is installed on your workstation.
+2. Clone the repository to your local directory.
+3. Open the `Proiect2026.sln` solution file.
+4. Execute the **Build & Run** command to launch the application.
